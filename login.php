@@ -12,5 +12,5 @@ $result = $conn->query($query);
 if ($result && $result->num_rows > 0) {
     echo "Welcome, $username!";
 } else {
-    echo "Invalid credentials.";
+    echo "Invalid credentials, buddy";
 }
