@@ -10,6 +10,7 @@ Do not deploy this anywhere reachable, and do not use any of this code as refere
 3. **OS Command Injection** — `ping.php` passes `$_GET['host']` to `shell_exec`.
 4. **Path Traversal** — `download.php` reads a file from `$_GET['file']` without sanitization.
 5. **Hardcoded Credentials** — `config.php` contains a hardcoded DB password.
+6. **Insecure Deserialization** — `prefs.php` calls `unserialize()` on a user-controlled cookie value.
 
 ## Setup
 
